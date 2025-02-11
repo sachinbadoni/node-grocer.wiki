@@ -1,4 +1,3 @@
-Welcome to the node-grocer wiki!
 <!DOCTYPE html>
 <html>
    <head>
